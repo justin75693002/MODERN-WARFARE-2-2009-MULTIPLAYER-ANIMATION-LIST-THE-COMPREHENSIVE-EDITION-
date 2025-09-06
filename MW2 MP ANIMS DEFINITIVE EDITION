@@ -1,0 +1,386 @@
+*	>>>  MODERN WARFARE 2 (2009) MULTIPLAYER ANIMATION LIST (THE COMPREHENSIVE EDITION)
+*	  >> ORGANIZED & NOTATED FOR YOUR CONVENIENCE https://twitter.com/justin75693002
+       
+
+ -----------------------------------------------------------------------------------------
+
+*			STATIC - STANDING ANIMATIONS
+//IDLE
+pb_stand_alert //j_gun
+pb_stand_alert_mg //j_gun
+pb_stand_alert_RPG //j_gun
+pb_stand_alert_pistol //tag_weapon_right
+pb_stand_alert_akimbo //tag_weapon_left + tag_weapon_right
+pb_stand_alert_shield //tag_weapon_left
+//ADS IDLE
+pb_stand_ads //j_gun
+pb_rifle_idleA_ads //j_gun
+pb_stand_ads_mg //j_gun
+pb_stand_ads_RPG //j_gun
+pb_stand_ads_pistol //tag_weapon_right
+//GRENADE
+pb_stand_grenade_pullpin //j_gun
+pb_stand_grenade_throw //j_gun
+pb_shield_grenade_pullpin //tag_weapon_left
+//MISC
+pb_stand_pullout_knife //j_gun
+pb_stand_remotecontroller //j_gun
+pb_shield_knife_pullout //tag_weapon_left
+pb_hold_idle //tag_inhand
+pb_stand_bombplant //???
+
+*			STATIC - CROUCHING ANIMATIONS ---------------------------------------------------------
+//IDLE
+pb_crouch_alert //j_gun
+pb_crouch_alert_RPG //j_gun
+pb_crouch_alert_pistol //tag_weapon_right
+pb_crouch_alert_akimbo //tag_weapon_left + tag_weapon_right
+pb_crouch_alert_shield ////tag_weapon_left
+//ADS IDLE
+pb_crouch_ads //j_gun
+pb_rifle_idleB_ads //j_gun
+pb_crouch_ads_RPG //j_gun
+pb_crouch_ads_pistol //tag_weapon_right
+//GRENADE
+pb_crouch_grenade_pullpin //j_gun
+pb_crouch_grenade_throw //j_gun
+//MISC
+pb_crouch_hold_idle //tag_inhand
+pb_crouch_remotecontroller //j_gun
+pb_crouch_bombplant //???
+
+*		STATIC - PRONE ANIMATIONS ------------------------------------------------------------
+//IDLE
+pb_prone_aim //j_gun
+pb_prone_aim_sniper //j_gun
+pb_prone_aim_RPG //j_gun
+pb_prone_aim_grenade //j_gun
+pb_prone_aim_pistol //tag_weapon_right
+pb_prone_aim_akimbo //tag_weapon_left + tag_weapon_right
+//MISC
+pb_prone_pullout_knife //j_gun
+pb_prone_hold //tag_inhand
+pb_prone_remotecontroller //j_gun
+pb_prone_bombplant //???
+
+*		STATIC - LAST STAND --------------------------------------------------------------------
+pb_deadhands_idle //j_gun
+pb_laststand_idle_RPG //j_gun
+pb_laststand_idle //tag_weapon_right
+pt_laststand_melee //tag_weapon_right
+pb_laststand_idle_akimbo //tag_weapon_left + tag_weapon_right
+pb_laststand_idle_shield //tag_weapon_left
+
+*		STUNTS ---------------------------------------------------------------------------
+//CROUCH+PRONE
+pb_crouch2prone //j_gun
+pb_prone2crouch //j_gun
+pb_prone2crouchrun //j_gun
+pb_prone2crouch_shield //j_gun + tag_weapon_left
+pb_dive_front //j_gun
+pb_dive_front_impact //j_gun
+pb_dive_back //j_gun
+pb_dive_back_impact //j_gun
+pb_dive_left_impact //j_gun
+pb_dive_right_impact //j_gun
+pb_dive_left //tag_weapon_right
+pb_dive_right //tag_weapon_right
+//JUMP
+pb_standjump_takeoff //j_gun
+pb_standjump_land //j_gun
+pb_runjump_takeoff //j_gun
+pb_runjump_land //j_gun
+pb_runjump_land_pistol //j_gun
+pb_runjump_takeoff_pistol //tag_weapon_left + tag_weapon_right
+pb_standjump_takeoff_pistol //tag_weapon_left + tag_weapon_right
+pb_standjump_land_pistol //tag_weapon_left + tag_weapon_right
+//MANTLE
+mp_mantle_over_low
+mp_mantle_over_mid
+mp_mantle_over_high
+mp_mantle_over_low_fr
+mp_mantle_over_mid_fr
+mp_mantle_over_high_fr
+mp_mantle_up_21
+mp_mantle_up_27
+mp_mantle_up_33
+mp_mantle_up_39
+mp_mantle_up_45
+mp_mantle_up_51
+mp_mantle_up_57
+mp_mantle_up_21_fr
+mp_mantle_up_27_fr
+mp_mantle_up_33_fr
+mp_mantle_up_39_fr
+mp_mantle_up_45_fr
+mp_mantle_up_51_fr
+mp_mantle_up_57_fr
+//LADDER
+pb_climbdown
+pb_climbup
+
+*		DYNAMIC - STANDING *SPEEDS ARE INDICATED ON THE LEFT HAND SIDE FOR EACH ANIMATION (in the order of fastest to slowest) ----------------------------------------------------------------------------------
+//FORWARD ~ mvm_actor_walk actor( ) (#) - ex: mvm_actor_walk actor1 1
+ 2 ● pb_sprint //j_gun
+ 2 ● pb_sprint_gundown //j_gun
+ 2 ● pb_sprint_shield //tag_weapon_left
+ 2 ● pb_sprint_pistol //tag_weapon_right
+ 2 ● pb_sprint_akimbo //tag_weapon_left + tag_weapon_right
+ 3 ● pb_sprint_mg //j_gun
+ 3 ● pb_sprint_RPG //j_gun
+ 3 ● pb_combatrun_forward_loop_stickgrenade //j_gun
+ 3 ● pb_combatrun_forward_mg //j_gun
+ 3 ● pb_combatrun_forward_RPG //j_gun
+ 3 ● pb_hold_run //tag_inhand
+ 3 ● pb_combatrun_forward_akimbo //tag_weapon_left + tag_weapon_right
+ 3 ● pb_pistol_run_fast //tag_weapon_right
+ 4 ● pb_walk_forward_RPG_ads //j_gun
+ 4 ● pb_sprint_hold //tag_inhand
+ 4 ● pb_combatrun_forward_loop //j_gun
+ 4 ● pb_combatrun_forward_shield //tag_weapon_left
+ 6 ● pb_stand_shoot_walk_forward //j_gun
+ 6 ● pb_combatwalk_forward_loop_pistol //tag_weapon_right
+ 9 ● pb_walk_forward_mg //j_gun
+10 ● pb_walk_forward_shield //tag_weapon_left
+20 ● pb_walk_forward_akimbo //tag_weapon_left + tag_weapon_right
+//BACKWARD ~ mvm_actor_walk actor( ) (#) backward - ex: mvm_actor_walk actor1 2 backward
+ 3 ● pb_combatrun_back_akimbo //tag_weapon_left + tag_weapon_right
+ 4 ● pb_hold_run_back //tag_inhand
+ 4 ● pb_combatrun_back_loop //j_gun
+ 4 ● pb_combatrun_back_loop_pistol //tag_weapon_right
+ 4 ● pb_combatrun_back_loop_grenade //tag_inhand
+ 5 ● pb_combatrun_back_mg //j_gun
+ 5 ● pb_combatrun_back_RPG //j_gun
+ 6 ● pb_walk_back_RPG_ads //j_gun rpg_mp
+ 7 ● pb_combatwalk_back_loop_pistol //tag_weapon_right
+ 7 ● pb_combatrun_back_shield //tag_weapon_left
+ 8 ● pb_stand_shoot_walk_back //j_gun
+10 ● pb_walk_back_shield //tag_weapon_left
+20 ● pb_walk_back_akimbo //tag_weapon_left + tag_weapon_right
+//LEFT ~ mvm_actor_walk actor( ) (#) left - ex: mvm_actor_walk actor1 3 left
+ 3 ● pb_combatrun_left_loop //j_gun
+ 3 ● pb_combatrun_left_RPG //j_gun
+ 3 ● pb_combatrun_left_loop_grenade //j_gun
+ 3 ● pb_hold_run_left //tag_inhand
+ 3 ● pb_combatrun_left_loop_pistol //tag_weapon_right
+ 3 ● pb_combatrun_left_akimbo //tag_weapon_left + tag_weapon_right
+ 4 ● pb_combatrun_left_mg //j_gun
+ 5 ● pb_walk_left_RPG_ads //j_gun
+ 5 ● pb_combatwalk_left_loop_pistol //tag_weapon_right
+ 6 ● pb_combatrun_left_shield //tag_weapon_left
+ 9 ● pb_stand_shoot_walk_left //j_gun
+12 ● pb_walk_left_shield //tag_weapon_left
+16 ● pb_walk_left_akimbo //tag_weapon_left + tag_weapon_right
+//RIGHT ~ mvm_actor_walk actor( ) (#) right - ex: mvm_actor_walk actor1 4 right
+ 3 ● pb_combatrun_right_loop_grenade //j_gun
+ 3 ● pb_combatrun_right_loop //j_gun
+ 3 ● pb_combatrun_right_RPG //j_gun
+ 3 ● pb_combatrun_right_loop_pistol //tag_weapon_right
+ 3 ● pb_hold_run_right //tag_inhand
+ 3 ● pb_combatrun_right_akimbo //tag_weapon_left + tag_weapon_right
+ 4 ● pb_combatrun_right_mg //j_gun
+ 5 ● pb_walk_right_RPG_ads //j_gun
+ 5 ● pb_combatwalk_right_loop_pistol //tag_weapon_right
+ 6 ● pb_combatrun_right_shield //tag_weapon_left
+ 8 ● pb_stand_shoot_walk_right //j_gun
+13 ● pb_walk_right_shield //tag_weapon_left
+20 ● pb_walk_right_akimbo //tag_weapon_left + tag_weapon_right
+
+*		DYNAMIC - STANDING *STUMBLE ----------------------------------------------------------------
+//FORWARD ~ mvm_actor_walk actor( ) (#) - ex: mvm_actor_walk actor1 5
+ 2 ● pb_stumble_forward //j_gun
+ 3 ● pb_stumble_grenade_forward //j_gun
+ 3 ● pb_stumble_pistol_forward //tag_weapon_right
+10 ● pb_stumble_walk_forward //j_gun
+10 ● pb_stumble_pistol_walk_forward //j_gun
+//BACKWARD ~ mvm_actor_walk actor( ) (#) backward - ex: mvm_actor_walk actor1 6 backward
+ 3 ● pb_stumble_back //j_gun
+ 3 ● pb_stumble_grenade_back //j_gun
+ 3 ● pb_stumble_pistol_back //tag_weapon_right
+10 ● pb_stumble_walk_back //j_gun
+10 ● pb_stumble_pistol_walk_back //tag_weapon_right
+//LEFT ~ mvm_actor_walk actor( ) (#) left - ex: mvm_actor_walk actor1 7 left
+ 3 ● pb_stumble_left //j_gun
+ 4 ● pb_stumble_grenade_left //j_gun
+ 4 ● pb_stumble_pistol_left //tag_weapon_right
+ 9 ● pb_stumble_walk_left //j_gun
+ 9 ● pb_stumble_pistol_walk_left //tag_weapon_right
+//RIGHT ~ mvm_actor_walk actor( ) (#) right - ex: mvm_actor_walk actor1 8 right
+ 3 ● pb_stumble_right //j_gun
+ 4 ● pb_stumble_grenade_right //j_gun
+ 4 ● pb_stumble_pistol_right //tag_weapon_right
+ 9 ● pb_stumble_walk_right //j_gun
+ 9 ● pb_stumble_pistol_walk_right //tag_weapon_right
+
+*		MOVING - CROUCH -----------------------------------------------------------------------
+//FORWARD ~ mvm_actor_walk actor( ) (#) - ex: mvm_actor_walk actor1 9
+ 4 ● pb_crouch_walk_forward_akimbo //tag_weapon_left + tag_weapon_right
+ 5 ● pb_crouch_run_forward //j_gun
+ 5 ● pb_crouch_run_forward_grenade //j_gun
+ 5 ● pb_crouch_run_forward_pistol //tag_weapon_right
+ 5 ● pb_crouch_run_forward_RPG //j_gun
+ 5 ● pb_crouch_hold_run //tag_inhand
+ 6 ● pb_crouch_walk_forward_pistol //tag_weapon_right
+ 7 ● pb_crouch_walk_forward_shield //tag_weapon_left
+ 7 ● pb_crouch_shoot_run_forward //j_gun
+ 10 ● pb_crouch_walk_forward_RPG //j_gun
+//BACKWARD ~ mvm_actor_walk actor( ) (#) backward - ex: mvm_actor_walk actor1 10 backward
+ 6 ● pb_crouch_run_back //j_gun
+ 6 ● pb_crouch_run_back_RPG //j_gun
+ 6 ● pb_crouch_run_back_pistol //tag_weapon_right
+ 7 ● pb_crouch_walk_back_akimbo //tag_weapon_left + tag_weapon_right
+ 9 ● pb_crouch_run_back_grenade //j_gun
+ 9 ● pb_crouch_hold_run_back //tag_inhand
+10 ● pb_crouch_shoot_run_back //j_gun
+10 ● pb_crouch_walk_back_RPG //j_gun
+10 ● pb_crouch_walk_back_pistol //tag_weapon_right
+11 ● pb_crouch_walk_back_shield //tag_weapon_left
+//LEFT ~ mvm_actor_walk actor( ) (#) left - ex: mvm_actor_walk actor1 11 left
+ 4 ● pb_crouch_run_left_RPG //j_gun
+ 4 ● pb_crouch_run_left_pistol //tag_weapon_right
+ 5 ● pb_crouch_run_left //j_gun
+ 5 ● pb_crouch_walk_left_akimbo //tag_weapon_left + tag_weapon_right
+ 6 ● pb_crouch_hold_run_left //tag_inhand
+ 6 ● pb_crouch_run_left_grenade //j_gun
+ 7 ● pb_crouch_shoot_run_left //j_gun
+ 7 ● pb_crouch_walk_left_pistol //tag_weapon_right
+ 8 ● pb_crouch_walk_left_RPG //j_gun
+ 9 ● pb_crouch_walk_left_shield //tag_weapon_left
+//RIGHT ~ mvm_actor_walk actor( ) (#) right - ex: mvm_actor_walk actor1 12 right
+ 5 ● pb_crouch_walk_right_akimbo //tag_weapon_left + tag_weapon_right
+ 5 ● pb_crouch_run_right //j_gun
+ 5 ● pb_crouch_run_right_pistol //tag_weapon_right
+ 7 ● pb_crouch_walk_right_pistol //tag_weapon_right
+ 7 ● pb_crouch_hold_run_right //tag_inhand
+ 4 ● pb_crouch_run_right_RPG //j_gun
+ 8 ● pb_crouch_walk_right_RPG //j_gun
+ 8 ● pb_crouch_walk_right_shield //j_gun
+ 7 ● pb_crouch_run_right_grenade //j_gun
+ 9 ● pb_crouch_shoot_run_right //j_gun
+
+*		MOVING - PRONE *SPEEDS AREN'T ACCURATE*--------------------------------------------------------------------------------------
+//FORWARD ~ mvm_actor_walk actor( ) (#) - ex: mvm_actor_walk actor1 13
+30 ● pb_prone_crawl //j_gun
+30 ● pb_prone_crawl_akimbo //tag_weapon_left + tag_weapon_right
+30 ● pb_prone_crawl_pistol //j_gun
+30 ● pb_prone_crawl_hold //tag_inhand
+30 ● pb_prone_grenade_crawl //tag_inhand
+//BACKWARD ~ mvm_actor_walk actor( ) (#) backward - ex: mvm_actor_walk actor1 14 backward
+30 ● pb_prone_crawl_back //j_gun
+30 ● pb_prone_crawl_back_akimbo //tag_weapon_left + tag_weapon_right
+30 ● pb_prone_grenade_crawl_back //tag_inhand
+30 ● pb_prone_crawl_back_hold //tag_inhand
+//LEFT ~ mvm_actor_walk actor( ) (#) left - ex: mvm_actor_walk actor1 15 left
+60 ● pb_prone_crawl_left //j_gun
+60 ● pb_prone_crawl_left_akimbo //tag_weapon_left + tag_weapon_right
+60 ● pb_prone_crawl_left_hold //tag_inhand
+60 ● pb_prone_grenade_crawl_left //tag_inhand
+//RIGHT ~ mvm_actor_walk actor( ) (#) right - ex: mvm_actor_walk actor1 16 right
+60 ● pb_prone_crawl_right //j_gun
+60 ● pb_prone_crawl_right_akimbo //tag_weapon_left + tag_weapon_right
+60 ● pb_prone_crawl_right_hold //tag_inhand
+60 ● pb_prone_grenade_crawl_right //tag_inhand
+
+*		MOVING - LAST STAND *SPEEDS AREN'T ACCURATE*--------------------------------------------------------------------------------------
+//FORWARD ~ mvm_actor_walk actor( ) (#) - ex: mvm_actor_walk actor1 17
+30 ● pb_laststand_crawl //tag_weapon_right
+30 ● pb_laststand_crawl_akimbo //tag_weapon_left + tag_weapon_right
+30 ● pb_laststand_crawl_RPG //j_gun
+30 ● pb_laststand_crawl_shield //tag_weapon_left
+30 ● pb_deadhands_crawl_forward //NA
+//BACKWARD ~ mvm_actor_walk actor( ) (#) backward - ex: mvm_actor_walk actor1 18 backward
+30 ● pb_laststand_crawl_back //tag_weapon_right
+30 ● pb_laststand_crawl_back_akimbo //tag_weapon_left + tag_weapon_right
+30 ● pb_laststand_crawl_back_RPG //j_gun
+30 ● pb_laststand_crawl_back_shield //tag_weapon_left
+30 ● pb_deadhands_crawl_back //NA
+//LEFT ~ mvm_actor_walk actor( ) (#) left - ex: mvm_actor_walk actor1 19 left
+30 ● pb_laststand_crawl_left //tag_weapon_right
+30 ● pb_laststand_crawl_left_akimbo //tag_weapon_left + tag_weapon_right
+30 ● pb_laststand_crawl_left_RPG //j_gun
+30 ● pb_laststand_crawl_left_shield //tag_weapon_left
+30 ● pb_deadhands_crawl_left //NA
+//RIGHT ~ mvm_actor_walk actor( ) (#) right - ex: mvm_actor_walk actor1 20 right
+30 ● pb_laststand_crawl_right //tag_weapon_right
+30 ● pb_laststand_crawl_right_akimbo //tag_weapon_left + tag_weapon_right
+30 ● pb_laststand_crawl_right_RPG //j_gun
+30 ● pb_laststand_crawl_right_shield //tag_weapon_left
+30 ● pb_deadhands_crawl_right //NA
+
+*		DEATHS - *ALL DUPLICATE ANIMATIONS HAVE BEEN REMOVED*
+//STANDING
+pb_stand_death_legs //
+pb_stand_death_lowerback //
+pb_stand_death_head_collapse //
+pb_stand_death_neckdeath_thrash //
+pb_stand_death_neckdeath //
+pb_stand_death_nervedeath //
+pb_stand_death_frontspin //
+pb_stand_death_headchest_topple //
+pb_stand_death_chest_blowback //
+pb_stand_death_chest_spin //
+pb_stand_death_shoulder_stumble //
+pb_stand_death_head_straight_back //
+pb_stand_death_tumbleback //
+pb_stand_death_kickup //
+pb_stand_death_stumbleforward //
+pb_stand_death_leg //
+pb_stand_death_leg_kickup //
+pb_stand_death_headshot_slowfall //
+pb_stand_death_shoulderback //
+pb_death_run_forward_crumple //
+pb_death_run_onfront //
+pb_death_run_stumble //
+pb_death_run_back //
+pb_death_run_left //
+pb_death_run_right //
+pb_shotgun_death_back1 //EXPLOSIVE
+pb_shotgun_death_back2 //EXPLOSIVE
+pb_shotgun_death_legs //
+pb_shotgun_death_spinL //
+pb_shotgun_death_spinR //
+pb_shotgun_death_front //
+pb_explosive_round_death_leg //
+//CROUCHING
+pb_crouch_death_headshot_front //
+pb_crouch_death_clutchchest //
+pb_crouch_death_fetal //
+pb_crouch_death_falltohands //
+pb_crouch_pain_holdStomach //
+pb_explosive_round_death_chestB
+pb_explosive_round_death_chestA
+//PRONING + LAST STAND
+pb_prone_death_quickdeath //
+pb_prone_painA_holdchest //
+pb_prone_painB_holdhead //
+pb_laststand_death //tag_weapon_right
+
+//EXPLOSIVE
+pb_explosion_death_B1
+pb_explosion_death_B2
+pb_explosion_death_B3
+pb_explosion_death_F1
+pb_explosion_death_L1
+pb_explosion_death_L2
+pb_explosion_death_R1
+pb_explosion_rundeath_B1
+pb_explosion_rundeath_B2
+pb_explosion_rundeath_F1
+pb_explosion_rundeath_F2
+pb_explosion_rundeath_F3
+pb_explosion_rundeath_L1
+pb_explosion_rundeath_R1
+
+
+
+
+
+
+
+		MISC *KIND OF WORKS WITH RPGS*
+pb_saw_gunner_aim_down_center
+pb_saw_gunner_aim_level_center
+pb_saw_gunner_aim_up_center
+pb_saw_gunner_prone_aim_down_center
+pb_saw_gunner_prone_aim_level_center
+pb_saw_gunner_prone_aim_up_center
